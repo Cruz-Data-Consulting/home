@@ -118,6 +118,18 @@
           <div class="impact"><strong>Impacto</strong><p>Visão ampla de negócio e adaptação rápida a diferentes contextos e desafios corporativos.</p></div>
         </article>
       </div>
+
+      <div class="section-header showcase-header">
+        <div>
+          <p class="section-tag">Painéis em Google Apps Script</p>
+          <h2>Dashboards web lendo direto do BigQuery</h2>
+        </div>
+        <p class="section-text">
+          Painéis publicados como Web App no Apps Script, com consultas ao BigQuery, cache diário e IA generativa.
+          Os dados abaixo são fictícios, apenas para demonstrar o visual e a navegação.
+        </p>
+      </div>
+      <div class="showcase-list" id="paineis"></div>
     </section>
 
     <section id="servicos" class="container section">
@@ -197,6 +209,18 @@
       </div>
     </div>
   </footer>
+
+  <div class="modal" id="painel-modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-top">
+        <div class="win-dots"><i></i><i></i><i></i></div>
+        <p id="modal-title"></p>
+        <button class="modal-close" aria-label="Fechar">×</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+  <div class="tip" id="tip"></div>
 
   <script src="script.js"></script>
 </body>
